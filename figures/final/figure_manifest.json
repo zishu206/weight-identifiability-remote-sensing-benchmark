@@ -1,0 +1,44 @@
+[
+  {
+    "file": "fig1.png",
+    "vector_file": "fig1.pdf",
+    "caption": "Empirical channel dependence and tile-disjoint spatial blocking.",
+    "source": "extended/fig1_data_and_spatial_design"
+  },
+  {
+    "file": "fig2.png",
+    "vector_file": "fig2.pdf",
+    "caption": "Direct RMSE normalized by the uniform-weight baseline and test prediction across five independent replicates.",
+    "source": "extended/recovery_results.csv; final/recovery_per_fit_relative_metrics.csv"
+  },
+  {
+    "file": "fig3.png",
+    "vector_file": "fig3.pdf",
+    "caption": "Within-model diagnostic vectors on a common 0–1 scale; values omitted in-panel for legibility.",
+    "source": "baseline/baseline_core_vectors.csv"
+  },
+  {
+    "file": "fig4.png",
+    "vector_file": "fig4.pdf",
+    "caption": "Prediction, directional alignment and native-scale diagnostic differences for interactions and the hybrid minimum branch.",
+    "source": "extended/recovery_results.csv"
+  },
+  {
+    "file": "fig5.png",
+    "vector_file": "fig5.pdf",
+    "caption": "Spatial replication, NLI-selected shift and buffered spatial-block sensitivity.",
+    "source": "baseline/baseline_perturbation_results.csv; extended/shift_matched_prediction_delta.csv; final/all_buffer_results.csv"
+  },
+  {
+    "file": "fig6.png",
+    "vector_file": "fig6.pdf",
+    "caption": "Noise, sample size, discretization and joint-distribution stress with five-replicate ranges and a multistart check.",
+    "source": "baseline/baseline_perturbation_results.csv; extended/discrete_multistart.csv"
+  },
+  {
+    "file": "figS1_spatial_distance_correlation.png",
+    "vector_file": "figS1_spatial_distance_correlation.pdf",
+    "caption": "Descriptive PC1 and channel pair correlations at 1–8 tile distances.",
+    "source": "final/spatial_distance_correlation.csv"
+  }
+]
