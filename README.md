@@ -43,6 +43,14 @@ The large common-domain array is not included. It must not be uploaded until the
 
 Purchased geospatial data, boreholes, monitoring points, geological maps, ArcMap projects, Shapefile components and other restricted source materials are excluded.
 
+## Archived release
+
+The final reproducibility package is archived at:
+
+- GitHub Release: https://github.com/zishu206/weight-identifiability-remote-sensing-benchmark/releases/tag/v1.0.1
+- Version DOI: https://doi.org/10.5281/zenodo.24616412
+- Concept DOI: https://doi.org/10.5281/zenodo.24616192
+
 ## Citation
 
-The repository URL, Release tag, archived DOI and licence are intentionally left as placeholders until the real public records are created.
+zishu206 (2026). Weight Identifiability Benchmark, Version v1.0.1 [Software]. Zenodo. https://doi.org/10.5281/zenodo.24616412
