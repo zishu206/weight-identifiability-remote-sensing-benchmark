@@ -1,0 +1,81 @@
+condition_id,protocol,replicate,label,seed,success,training_loss,iterations,message
+10,random_pixel,0,random,64000,True,0.08096847920661389,36,Optimization terminated successfully
+10,random_pixel,0,random,65009,True,0.08096847920643555,34,Optimization terminated successfully
+10,random_pixel,0,random,66018,True,0.08096847920644808,35,Optimization terminated successfully
+10,random_pixel,0,random,67027,True,0.08096847920653091,35,Optimization terminated successfully
+10,random_pixel,0,ridge_warm,64000,True,0.08096847920697976,36,Optimization terminated successfully
+10,random_pixel,0,ridge_warm_ftol,64000,True,0.08096848960763853,25,ftol=1e-08
+10,random_pixel,0,ridge_warm_ftol,64000,True,0.08096847922204992,30,ftol=1e-10
+10,random_pixel,0,ridge_warm_ftol,64000,True,0.08096847920697976,36,ftol=1e-12
+10,random_pixel,1,random,64001,True,0.08193757281226201,31,Optimization terminated successfully
+10,random_pixel,1,random,65010,True,0.08193757281218299,29,Optimization terminated successfully
+10,random_pixel,1,random,66019,True,0.08193757281231352,30,Optimization terminated successfully
+10,random_pixel,1,random,67028,True,0.0819375728124303,30,Optimization terminated successfully
+10,random_pixel,1,ridge_warm,64001,True,0.0819375728123531,30,Optimization terminated successfully
+10,random_pixel,1,ridge_warm_ftol,64001,True,0.08193758540762332,23,ftol=1e-08
+10,random_pixel,1,ridge_warm_ftol,64001,True,0.08193757282746987,29,ftol=1e-10
+10,random_pixel,1,ridge_warm_ftol,64001,True,0.0819375728123531,30,ftol=1e-12
+10,random_pixel,2,random,64002,True,0.08353286526881301,31,Optimization terminated successfully
+10,random_pixel,2,random,65011,True,0.08353286526880346,31,Optimization terminated successfully
+10,random_pixel,2,random,66020,True,0.08353286526882477,30,Optimization terminated successfully
+10,random_pixel,2,random,67029,True,0.08353286526927997,31,Optimization terminated successfully
+10,random_pixel,2,ridge_warm,64002,True,0.08353286526880047,30,Optimization terminated successfully
+10,random_pixel,2,ridge_warm_ftol,64002,True,0.083532874748957,24,ftol=1e-08
+10,random_pixel,2,ridge_warm_ftol,64002,True,0.0835328652972813,29,ftol=1e-10
+10,random_pixel,2,ridge_warm_ftol,64002,True,0.08353286526880047,30,ftol=1e-12
+10,random_pixel,3,random,64003,True,0.08664032933831532,32,Optimization terminated successfully
+10,random_pixel,3,random,65012,True,0.0866403293382976,31,Optimization terminated successfully
+10,random_pixel,3,random,66021,True,0.08664032933850863,29,Optimization terminated successfully
+10,random_pixel,3,random,67030,True,0.08664032933850192,29,Optimization terminated successfully
+10,random_pixel,3,ridge_warm,64003,True,0.08664032933825797,31,Optimization terminated successfully
+10,random_pixel,3,ridge_warm_ftol,64003,True,0.08664034165669483,23,ftol=1e-08
+10,random_pixel,3,ridge_warm_ftol,64003,True,0.08664032938759181,29,ftol=1e-10
+10,random_pixel,3,ridge_warm_ftol,64003,True,0.08664032933825797,31,ftol=1e-12
+10,random_pixel,4,random,64004,True,0.08586441496437838,30,Optimization terminated successfully
+10,random_pixel,4,random,65013,True,0.08586441496439062,30,Optimization terminated successfully
+10,random_pixel,4,random,66022,True,0.08586441496437032,30,Optimization terminated successfully
+10,random_pixel,4,random,67031,True,0.08586441496437912,32,Optimization terminated successfully
+10,random_pixel,4,ridge_warm,64004,True,0.08586441496435385,30,Optimization terminated successfully
+10,random_pixel,4,ridge_warm_ftol,64004,True,0.08586442810982714,23,ftol=1e-08
+10,random_pixel,4,ridge_warm_ftol,64004,True,0.0858644149995703,29,ftol=1e-10
+10,random_pixel,4,ridge_warm_ftol,64004,True,0.08586441496435385,30,ftol=1e-12
+21,spatial_block,0,random,65100,True,0.08373935031384612,27,Optimization terminated successfully
+21,spatial_block,0,random,66109,True,0.08373935031388116,29,Optimization terminated successfully
+21,spatial_block,0,random,67118,True,0.0837393503138425,29,Optimization terminated successfully
+21,spatial_block,0,random,68127,True,0.08373935031384917,26,Optimization terminated successfully
+21,spatial_block,0,ridge_warm,65100,True,0.08373935031397094,29,Optimization terminated successfully
+21,spatial_block,0,ridge_warm_ftol,65100,True,0.0837393683588373,22,ftol=1e-08
+21,spatial_block,0,ridge_warm_ftol,65100,True,0.08373935032563655,28,ftol=1e-10
+21,spatial_block,0,ridge_warm_ftol,65100,True,0.08373935031397094,29,ftol=1e-12
+21,spatial_block,1,random,65101,True,0.08633435686769765,27,Optimization terminated successfully
+21,spatial_block,1,random,66110,True,0.08633435686761731,27,Optimization terminated successfully
+21,spatial_block,1,random,67119,True,0.08633435686804078,30,Optimization terminated successfully
+21,spatial_block,1,random,68128,True,0.08633435686784648,30,Optimization terminated successfully
+21,spatial_block,1,ridge_warm,65101,True,0.08633435686803995,26,Optimization terminated successfully
+21,spatial_block,1,ridge_warm_ftol,65101,True,0.08633435893335684,17,ftol=1e-08
+21,spatial_block,1,ridge_warm_ftol,65101,True,0.08633435688613574,22,ftol=1e-10
+21,spatial_block,1,ridge_warm_ftol,65101,True,0.08633435686803995,26,ftol=1e-12
+21,spatial_block,2,random,65102,True,0.09198533655486496,25,Optimization terminated successfully
+21,spatial_block,2,random,66111,True,0.0919853365548716,32,Optimization terminated successfully
+21,spatial_block,2,random,67120,True,0.09198533655470237,32,Optimization terminated successfully
+21,spatial_block,2,random,68129,True,0.09198533655490387,32,Optimization terminated successfully
+21,spatial_block,2,ridge_warm,65102,True,0.09198533655477396,29,Optimization terminated successfully
+21,spatial_block,2,ridge_warm_ftol,65102,True,0.09198534364013214,21,ftol=1e-08
+21,spatial_block,2,ridge_warm_ftol,65102,True,0.09198533656152971,28,ftol=1e-10
+21,spatial_block,2,ridge_warm_ftol,65102,True,0.09198533655477396,29,ftol=1e-12
+21,spatial_block,3,random,65103,True,0.0772925349895303,30,Optimization terminated successfully
+21,spatial_block,3,random,66112,True,0.07729253498955194,26,Optimization terminated successfully
+21,spatial_block,3,random,67121,True,0.07729253498957613,29,Optimization terminated successfully
+21,spatial_block,3,random,68130,True,0.0772925349896507,27,Optimization terminated successfully
+21,spatial_block,3,ridge_warm,65103,True,0.07729253498957515,27,Optimization terminated successfully
+21,spatial_block,3,ridge_warm_ftol,65103,True,0.07729253549175866,24,ftol=1e-08
+21,spatial_block,3,ridge_warm_ftol,65103,True,0.07729253499901077,26,ftol=1e-10
+21,spatial_block,3,ridge_warm_ftol,65103,True,0.07729253498957515,27,ftol=1e-12
+21,spatial_block,4,random,65104,True,0.08331223099018535,27,Optimization terminated successfully
+21,spatial_block,4,random,66113,True,0.08331223099018142,28,Optimization terminated successfully
+21,spatial_block,4,random,67122,True,0.08331223099036421,28,Optimization terminated successfully
+21,spatial_block,4,random,68131,True,0.08331223099041621,28,Optimization terminated successfully
+21,spatial_block,4,ridge_warm,65104,True,0.08331223099018811,28,Optimization terminated successfully
+21,spatial_block,4,ridge_warm_ftol,65104,True,0.08331227204098766,21,ftol=1e-08
+21,spatial_block,4,ridge_warm_ftol,65104,True,0.08331223099227071,27,ftol=1e-10
+21,spatial_block,4,ridge_warm_ftol,65104,True,0.08331223099018811,28,ftol=1e-12

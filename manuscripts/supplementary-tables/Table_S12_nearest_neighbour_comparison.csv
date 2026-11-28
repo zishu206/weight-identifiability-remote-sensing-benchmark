@@ -1,0 +1,6 @@
+study,input,truth_object,spatial_protocols,relation
+Mamalakis et al. 2022,Synthetic geoscience regression,Additive attribution heatmaps,Not the focus,Direct known-truth XAI predecessor
+Krell et al. 2025,Synthetic correlated geoscience data,Neural-network attribution,Correlation and superpixels,Attribution variability under dependence
+Sweet et al. 2023,Process-based crop simulations,Process-plausible importance,Six evaluation strategies,Evaluation affects prediction and explanation
+Lengerich et al. 2020,General additive/interaction models,Purified functional-ANOVA effects,Not the focus,Interaction estimands require explicit decomposition
+Present revision,Empirical remote-sensing joint distribution and grid indices,Composite-index structural parameters plus separately labelled diagnostics,"Random, tile, tile-disjoint blocks, NLI-selected joint shift","Combination of direct recovery, estimand validity and protocol stress"

@@ -1,0 +1,6 @@
+mechanism,known_fixed,estimated,initialization,objective_optimizer
+Linear,Xw; linear branch,13 simplex weights + intercept,4 random + Ridge warm start,Squared error; SLSQP; ftol 1e-12; maxiter 500
+Monotonic link,expit link; intercept 0.64 and scale 0.05 used for initialization only,13 simplex weights + intercept + log scale,4 random + Ridge warm start,Squared error; analytic gradient; SLSQP
+Nonlinear additive,All 13 powers fixed to generating values,13 simplex weights + intercept,4 random + Ridge warm start,Squared error; SLSQP
+Interactions,Three interaction pairs and their functional forms known; coefficients estimated,13 simplex main weights + 3 interaction coefficients + intercept,4 random + Ridge warm start,Squared error; SLSQP
+Hybrid minimum branch,NLI/NWDI minimum branch and 0.5/0.5 mixing fixed,13 simplex linear-branch weights + intercept,4 random + Ridge warm start,Squared error; SLSQP
