@@ -1,0 +1,35 @@
+# Proprietary/local geospatial data
+restricted/
+proprietary/
+local_data/
+private_data/
+*.shp
+*.dbf
+*.shx
+*.sbn
+*.sbx
+*.mxd
+*.tfw
+*.cpg
+*.lock
+*.tab
+*.apr
+*.dbg
+
+# Large data assets are not stored in the normal Git history
+*.npz
+*.tif
+*.tiff
+*.zip
+
+# Local machine and temporary files
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.DS_Store
+Thumbs.db
+*.tmp
+*.log
+.env
+.venv/
+venv/
