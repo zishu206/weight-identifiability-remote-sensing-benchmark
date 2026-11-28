@@ -1,0 +1,60 @@
+{
+  "experiment": "identifiability_baseline_v1",
+  "frozen_date": "2026-11-27",
+  "data_sha256": "2D16B1DEC086341B1423307857C8058AD318E462E5F5389A5F4CBD5D2CCDC43F",
+  "channels": ["NLI", "NBD", "NCLAY", "NSAL", "NAI", "NSI", "NCUR", "NDW", "NWDI", "NSAR", "NLST", "NVFI", "NLULC"],
+  "true_weights": [0.15, 0.10, 0.06, 0.04, 0.10, 0.10, 0.03, 0.05, 0.13, 0.08, 0.06, 0.06, 0.04],
+  "additive_powers": [1.0, 0.5, 1.5, 2.0, 1.0, 0.5, 1.5, 2.0, 1.0, 0.5, 1.5, 2.0, 1.0],
+  "interaction_columns": [[4, 5], [0, 10], [7, 8]],
+  "interaction_coefficients": [0.8, -0.5, 0.4],
+  "logistic_intercept": 0.64,
+  "logistic_scale": 0.05,
+  "mechanisms": ["linear", "monotonic_logistic", "nonlinear_additive", "interaction", "noncompensatory_min"],
+  "core": {
+    "protocols": ["random_pixel", "tile_group", "spatial_block", "covariate_shift"],
+    "sample_sizes": {"train": 12000, "validation": 6000, "test": 12000},
+    "model_seeds": [101, 202, 303],
+    "split_seed": 20261127,
+    "response_seed": 20261201,
+    "noise_ratio": 0.20,
+    "spatial_block_tiles": 4
+  },
+  "models": {
+    "ridge": {"alpha": 1.0},
+    "elastic_net": {"alpha": 0.001, "l1_ratio": 0.2, "max_iter": 5000},
+    "gam": {"n_knots": 5, "degree": 3, "ridge_alpha": 1.0},
+    "bp": {"hidden_layer_sizes": [32, 16], "activation": "tanh", "solver": "adam", "alpha": 0.0001, "batch_size": 256, "learning_rate_init": 0.001, "max_iter": 400, "early_stopping": true, "validation_fraction": 0.15, "n_iter_no_change": 25, "tol": 0.00001},
+    "random_forest": {"n_estimators": 160, "max_features": 0.8, "min_samples_leaf": 2, "n_jobs": 2},
+    "constrained": {"max_iter": 500, "ftol": 1e-12}
+  },
+  "explanation": {"test_subsample": 3000, "permutation_repeats": 2, "seed": 20261203},
+  "spatial_folds": {
+    "mechanisms": ["linear", "monotonic_logistic", "nonlinear_additive"],
+    "models": ["Ridge", "BP", "Constrained"],
+    "split_seeds": [3101, 3102, 3103, 3104, 3105],
+    "model_seed": 707,
+    "response_seed": 20261201
+  },
+  "stress": {
+    "mechanisms": ["linear", "nonlinear_additive"],
+    "models": ["Ridge", "BP", "Constrained"],
+    "protocols": ["random_pixel", "spatial_block"],
+    "replicates": [0, 1, 2, 3, 4],
+    "base_train": 4000,
+    "validation": 2000,
+    "test": 12000,
+    "noise_ratios": [0.05, 0.20, 1.0, 2.0],
+    "train_sizes": [250, 1000, 4000, 12000],
+    "discretization_classes": [0, 5, 3],
+    "collinearity_modes": ["empirical", "independent_columns"],
+    "base_noise_ratio": 0.20,
+    "split_seed_base": 61000,
+    "response_seed_base": 62000,
+    "model_seed_base": 63000
+  },
+  "high_prediction_r2_threshold": 0.80,
+  "low_alignment_cosine_threshold": 0.90,
+  "tuning_policy": "No external validation/test tuning. Fixed model configurations and zero-search budget are used for every model; results apply to these declared configurations, not to the best possible member of each model family.",
+  "primary_analysis": "M1-M3 only: explicit weight/coefficient recovery and diagnostic alignment. M4-M5: prediction, structured branch/main parameters, and explicitly labelled non-global diagnostics.",
+  "secondary_analysis": "Spatial-fold variation, independent response/sample replicates, noise, sample size, discretization and collinearity stress."
+}

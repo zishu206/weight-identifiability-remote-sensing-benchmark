@@ -1,0 +1,54 @@
+{
+  "source_file_name": "TaiXi_13indicators_30m.tif",
+  "crs": "EPSG:4326",
+  "crs_name": "WGS 84 geographic coordinate system",
+  "epsg": 4326,
+  "width": 6280,
+  "height": 11348,
+  "band_count": 13,
+  "dtypes": [
+    "float32",
+    "float32",
+    "float32",
+    "float32",
+    "float32",
+    "float32",
+    "float32",
+    "float32",
+    "float32",
+    "float32",
+    "float32",
+    "float32",
+    "float32"
+  ],
+  "band_descriptions": [
+    "NLI",
+    "BD",
+    "CLAY",
+    "SAL",
+    "RELIEF",
+    "SLOPE",
+    "CURV",
+    "DISTW",
+    "WDENS",
+    "SAR",
+    "LST",
+    "NDVI",
+    "LULC"
+  ],
+  "bounds": {
+    "left": 119.30767833518078,
+    "bottom": 21.90155544753282,
+    "right": 121.00010433046197,
+    "top": 24.95978000078932
+  },
+  "affine": {
+    "a": 0.00026949458523585647,
+    "b": 0.0,
+    "c": 119.30767833518078,
+    "d": 0.0,
+    "e": -0.00026949458523585647,
+    "f": 24.95978000078932
+  },
+  "grid_note": "The common-domain NPZ stores tile indices; this source GeoTIFF supplies the CRS and transform used to interpret those indices."
+}

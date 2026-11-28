@@ -1,0 +1,38 @@
+[
+  {
+    "file": "fig1_data_and_spatial_design.png",
+    "vector_file": "fig1_data_and_spatial_design.pdf",
+    "caption": "Empirical channel dependence and the actual tile-disjoint spatial-block assignment. Grid indices establish tile separation, not statistical spatial independence or calibrated geographic distance.",
+    "source": "baseline/channel_correlation_sample.csv; baseline/baseline_core_split_indices.npz"
+  },
+  {
+    "file": "fig2_direct_recovery_and_prediction.png",
+    "vector_file": "fig2_direct_recovery_and_prediction.pdf",
+    "caption": "Same-scale direct parameter recovery and test prediction under five independent split/response replicates. Only the top row is a direct parameter-recovery endpoint; prediction is shown separately.",
+    "source": "extended/recovery_results.csv"
+  },
+  {
+    "file": "fig3_explanation_target_discordance.png",
+    "vector_file": "fig3_explanation_target_discordance.pdf",
+    "caption": "Prediction and diagnostic discordance for interactions and the hybrid minimum-branch mechanism. Main-effect, branch, gradient, component-scale and permutation vectors are different estimands, not interchangeable weight estimates.",
+    "source": "extended/recovery_results.csv"
+  },
+  {
+    "file": "fig4_explanation_object_vectors.png",
+    "vector_file": "fig4_explanation_object_vectors.pdf",
+    "caption": "Within-model diagnostic vectors on the full 0–1 positive-normalized colour scale. Differences among rows are differences in explanation targets and must not be read as independent parameter-recovery errors.",
+    "source": "baseline/baseline_core_vectors.csv"
+  },
+  {
+    "file": "fig5_spatial_replication_and_joint_shift.png",
+    "vector_file": "fig5_spatial_replication_and_joint_shift.pdf",
+    "caption": "Five repeated tile-disjoint partitions and NLI-selected multivariate shift relative to spatial-block validation. R² and RMSE changes are shown together because the shifted test response variance can change markedly.",
+    "source": "baseline/baseline_perturbation_results.csv; extended/shift_matched_prediction_delta.csv; extended/shift_scale_diagnostics.csv"
+  },
+  {
+    "file": "fig6_stress_and_optimization_checks.png",
+    "vector_file": "fig6_stress_and_optimization_checks.pdf",
+    "caption": "Noise and sample-size trajectories plus categorical discretization and joint-distribution stress. Discrete-response multistart results are overlaid; independent channel permutation is a composite joint-distribution intervention, not a collinearity-only dose response.",
+    "source": "baseline/baseline_perturbation_results.csv; extended/discrete_multistart.csv"
+  }
+]

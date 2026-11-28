@@ -1,0 +1,13 @@
+protocol,subset,branch,n,fraction
+spatial_block,train,NLI_active,11931,0.99425
+spatial_block,train,NWDI_active,52,0.004333333333333333
+spatial_block,train,near_equal,17,0.0014166666666666668
+spatial_block,test,NLI_active,11827,0.9855833333333334
+spatial_block,test,NWDI_active,142,0.011833333333333333
+spatial_block,test,near_equal,31,0.0025833333333333333
+covariate_shift,train,NLI_active,11948,0.9956666666666667
+covariate_shift,train,NWDI_active,49,0.004083333333333333
+covariate_shift,train,near_equal,3,0.00025
+covariate_shift,test,NLI_active,11707,0.9755833333333334
+covariate_shift,test,NWDI_active,216,0.018
+covariate_shift,test,near_equal,77,0.006416666666666667

@@ -1,0 +1,239 @@
+{
+  "scope": "Final reference identity and citation audit; no fabricated identifiers.",
+  "reference_count": 29,
+  "citation_numbers_used": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29
+  ],
+  "all_references_cited": true,
+  "all_citations_resolve": true,
+  "verification_boundary": "Eight high-priority or nearest-neighbour records were checked against publisher/PMLR sources. Remaining entries retain the teacher-reviewed canonical bibliography and were not all independently re-fetched in this round.",
+  "references": [
+    {
+      "number": 1,
+      "reference": "Greco S, Ishizaka A, Tasiou M, Torrisi G. On the methodological",
+      "status": "publisher_page_checked",
+      "url": "https://doi.org/10.1007/s11205-017-1832-9",
+      "correction": "Social Indicators Research 141:61–94; 2019"
+    },
+    {
+      "number": 2,
+      "reference": "Saaty T L. Decision making with the analytic hierarchy process.",
+      "status": "publisher_page_checked",
+      "url": "https://doi.org/10.1504/IJSSCI.2008.017590",
+      "correction": "International Journal of Services Sciences 1(1); 2008"
+    },
+    {
+      "number": 3,
+      "reference": "Molnar C, König G, Herbinger J, et al. General pitfalls of",
+      "status": "publisher_page_checked",
+      "url": "https://link.springer.com/chapter/10.1007/978-3-031-04083-2_4"
+    },
+    {
+      "number": 4,
+      "reference": "Rudin C. Stop explaining black box machine learning models for",
+      "status": "retained_from_teacher_reviewed_canonical",
+      "url": null,
+      "note": "Bibliographic identifier retained; not independently re-fetched during final verification."
+    },
+    {
+      "number": 5,
+      "reference": "Yang M, Kim B. Benchmarking attribution methods with relative",
+      "status": "retained_from_teacher_reviewed_canonical",
+      "url": null,
+      "note": "Bibliographic identifier retained; not independently re-fetched during final verification."
+    },
+    {
+      "number": 6,
+      "reference": "Hooker S, Erhan D, Kindermans P J, et al. A benchmark for",
+      "status": "retained_from_teacher_reviewed_canonical",
+      "url": null,
+      "note": "Bibliographic identifier retained; not independently re-fetched during final verification."
+    },
+    {
+      "number": 7,
+      "reference": "Gevaert C M. Explainable AI for earth observation: a review",
+      "status": "retained_from_teacher_reviewed_canonical",
+      "url": null,
+      "note": "Bibliographic identifier retained; not independently re-fetched during final verification."
+    },
+    {
+      "number": 8,
+      "reference": "Mamalakis A, Ebert-Uphoff I, Barnes E A. Neural network",
+      "status": "publisher_pdf_checked",
+      "url": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/DDA562FC7B9A2B30710582861920860E/S2634460222000073a.pdf/neural-network-attribution-methods-for-problems-in-geoscience-a-novel-synthetic-benchmark-dataset.pdf"
+    },
+    {
+      "number": 9,
+      "reference": "Tolomei G, Silvestri F, Haines A, et al. Interpretable predictions",
+      "status": "retained_from_teacher_reviewed_canonical",
+      "url": null,
+      "note": "Bibliographic identifier retained; not independently re-fetched during final verification."
+    },
+    {
+      "number": 10,
+      "reference": "Sundararajan M, Taly A, Yan Q. Axiomatic attribution for deep",
+      "status": "retained_from_teacher_reviewed_canonical",
+      "url": null,
+      "note": "Bibliographic identifier retained; not independently re-fetched during final verification."
+    },
+    {
+      "number": 11,
+      "reference": "Krell E, Mamalakis A, King S A, Tissot P, Ebert-Uphoff I. The",
+      "status": "publisher_page_checked",
+      "url": "https://doi.org/10.1017/eds.2025.19",
+      "correction": "Authors: Evan Krell, Antonios Mamalakis, Scott A. King, Philippe Tissot, Imme Ebert-Uphoff"
+    },
+    {
+      "number": 12,
+      "reference": "Roberts D R, Bahn V, Ciuti S, et al. Cross-validation strategies",
+      "status": "retained_from_teacher_reviewed_canonical",
+      "url": null,
+      "note": "Bibliographic identifier retained; not independently re-fetched during final verification."
+    },
+    {
+      "number": 13,
+      "reference": "Meyer A P, Ley D, Srinivas S, Lakkaraju H. On minimizing the",
+      "status": "publisher_page_checked",
+      "url": "https://proceedings.mlr.press/v216/meyer23a.html"
+    },
+    {
+      "number": 14,
+      "reference": "Ploton P, Mortier F, Réjou-Méchain M, et al. Spatial validation",
+      "status": "retained_from_teacher_reviewed_canonical",
+      "url": null,
+      "note": "Bibliographic identifier retained; not independently re-fetched during final verification."
+    },
+    {
+      "number": 15,
+      "reference": "Sweet L-B, Müller C, Anand M, Zscheischler J. Cross-validation",
+      "status": "publisher_page_checked",
+      "url": "https://doi.org/10.1175/AIES-D-23-0026.1",
+      "correction": "Authors: Lily-belle Sweet, Christoph Müller, Mohit Anand, Jakob Zscheischler"
+    },
+    {
+      "number": 16,
+      "reference": "Lengerich B, Tan S, Chang C H, et al. Purifying interaction",
+      "status": "publisher_page_checked",
+      "url": "https://proceedings.mlr.press/v108/lengerich20a.html"
+    },
+    {
+      "number": 17,
+      "reference": "Breiman L. Random forests. *Machine Learning*, 2001, 45: 5–32.",
+      "status": "retained_from_teacher_reviewed_canonical",
+      "url": null,
+      "note": "Bibliographic identifier retained; not independently re-fetched during final verification."
+    },
+    {
+      "number": 18,
+      "reference": "Pedregosa F, Varoquaux G, Gramfort A, et al. Scikit-learn:",
+      "status": "retained_from_teacher_reviewed_canonical",
+      "url": null,
+      "note": "Bibliographic identifier retained; not independently re-fetched during final verification."
+    },
+    {
+      "number": 19,
+      "reference": "Hastie T J, Tibshirani R J. Generalized additive models.",
+      "status": "retained_from_teacher_reviewed_canonical",
+      "url": null,
+      "note": "Bibliographic identifier retained; not independently re-fetched during final verification."
+    },
+    {
+      "number": 20,
+      "reference": "Lundberg S M, Lee S I. A unified approach to interpreting model",
+      "status": "retained_from_teacher_reviewed_canonical",
+      "url": null,
+      "note": "Bibliographic identifier retained; not independently re-fetched during final verification."
+    },
+    {
+      "number": 21,
+      "reference": "Ancona M, Ceolini E, Öztireli C, et al. Towards better",
+      "status": "retained_from_teacher_reviewed_canonical",
+      "url": null,
+      "note": "Bibliographic identifier retained; not independently re-fetched during final verification."
+    },
+    {
+      "number": 22,
+      "reference": "Adebayo J, Gilmer J, Muelly M, et al. Sanity checks for saliency",
+      "status": "retained_from_teacher_reviewed_canonical",
+      "url": null,
+      "note": "Bibliographic identifier retained; not independently re-fetched during final verification."
+    },
+    {
+      "number": 23,
+      "reference": "Samek W, Montavon G, Lapuschkin S, et al. Explaining deep neural",
+      "status": "retained_from_teacher_reviewed_canonical",
+      "url": null,
+      "note": "Bibliographic identifier retained; not independently re-fetched during final verification."
+    },
+    {
+      "number": 24,
+      "reference": "Montgomery D C, Peck E A, Vining G G. *Introduction to Linear",
+      "status": "retained_from_teacher_reviewed_canonical",
+      "url": null,
+      "note": "Bibliographic identifier retained; not independently re-fetched during final verification."
+    },
+    {
+      "number": 25,
+      "reference": "O’Brien R M. A caution regarding rules of thumb for variance",
+      "status": "retained_from_teacher_reviewed_canonical",
+      "url": null,
+      "note": "Bibliographic identifier retained; not independently re-fetched during final verification."
+    },
+    {
+      "number": 26,
+      "reference": "Jolliffe I T. *Principal Component Analysis*. 2nd ed. New York:",
+      "status": "retained_from_teacher_reviewed_canonical",
+      "url": null,
+      "note": "Bibliographic identifier retained; not independently re-fetched during final verification."
+    },
+    {
+      "number": 27,
+      "reference": "Virtanen P, Gommers R, Oliphant T E, et al. SciPy 1.0:",
+      "status": "retained_from_teacher_reviewed_canonical",
+      "url": null,
+      "note": "Bibliographic identifier retained; not independently re-fetched during final verification."
+    },
+    {
+      "number": 28,
+      "reference": "Oliphant T E. *A Guide to NumPy*. USA: Trelgol Publishing, 2006.",
+      "status": "retained_from_teacher_reviewed_canonical",
+      "url": null,
+      "note": "Bibliographic identifier retained; not independently re-fetched during final verification."
+    },
+    {
+      "number": 29,
+      "reference": "Harris C R, Millman K J, van der Walt S J, et al. Array",
+      "status": "retained_from_teacher_reviewed_canonical",
+      "url": null,
+      "note": "Bibliographic identifier retained; not independently re-fetched during final verification."
+    }
+  ]
+}

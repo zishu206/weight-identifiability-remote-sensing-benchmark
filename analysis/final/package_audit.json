@@ -1,0 +1,18 @@
+{
+  "first_review_file_count": 100,
+  "first_review_files_byte_identical": true,
+  "raw_counts": {
+    "buffer_fit_records.csv": 450,
+    "buffer_results.csv": 675,
+    "buffer_vectors.csv": 8775
+  },
+  "raw_counts_pass": true,
+  "reference_count": 29,
+  "all_29_references_cited": true,
+  "word_basic_checks_pass": true,
+  "word_manuscript_checks_pass": true,
+  "supplement_file_count": 51,
+  "final_figure_png_count": 7,
+  "common_domain_included": false,
+  "common_domain_sha256": "2D16B1DEC086341B1423307857C8058AD318E462E5F5389A5F4CBD5D2CCDC43F"
+}

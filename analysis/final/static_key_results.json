@@ -1,0 +1,78 @@
+{
+  "uniform_weight_rmse": 0.03538461538461538,
+  "zero_vector_rmse": 0.08467131018964316,
+  "n_direct_groups": 28,
+  "nrmse_uniform_median_range": [
+    0.019356236530205694,
+    0.3623217337240065
+  ],
+  "bias_fraction_median_range": [
+    0.051487871720847095,
+    0.9673285844517402
+  ],
+  "explanation_variance_groups": 60,
+  "explanation_sd_smaller_than_across_fit_groups": 55,
+  "explanation_sd_ratio_median": 0.2828671806175699,
+  "analysis_population": [
+    {
+      "analysis": "Original three-seed core",
+      "mechanisms": "All five",
+      "protocols": "Four core protocols",
+      "models": "Six",
+      "experimental_unit": "One data-response instance; three algorithm seeds",
+      "n_fits": 360,
+      "n_diagnostic_records": 540,
+      "main_outputs": "Table 2; original branch and shift diagnostics; Figure 3 vectors"
+    },
+    {
+      "analysis": "Five independent split/response repeats",
+      "mechanisms": "All five",
+      "protocols": "Four core protocols",
+      "models": "Six",
+      "experimental_unit": "Five split/response repeats; model seed 101",
+      "n_fits": 600,
+      "n_diagnostic_records": 900,
+      "main_outputs": "Table 1; Figures 2, 4; uncertainty and paired comparisons"
+    },
+    {
+      "analysis": "Explanation-only repeats",
+      "mechanisms": "All five",
+      "protocols": "Four core protocols",
+      "models": "GAM, MLP, random forest",
+      "experimental_unit": "Five explanation seeds on repeat-0 fixed fitted models",
+      "n_fits": 0,
+      "n_diagnostic_records": 600,
+      "main_outputs": "Explanation-only SD and variance-source comparison"
+    },
+    {
+      "analysis": "Five repeated spatial partitions",
+      "mechanisms": "Linear, monotonic link, nonlinear additive",
+      "protocols": "Tile-disjoint blocks",
+      "models": "Ridge, MLP, oracle",
+      "experimental_unit": "Five spatial partitions",
+      "n_fits": 45,
+      "n_diagnostic_records": 75,
+      "main_outputs": "Figure 5A"
+    },
+    {
+      "analysis": "Stress experiments",
+      "mechanisms": "Linear and nonlinear additive",
+      "protocols": "Random pixel and tile-disjoint blocks",
+      "models": "Ridge, MLP, oracle",
+      "experimental_unit": "Five response/sampling replicates per stress condition",
+      "n_fits": 720,
+      "n_diagnostic_records": 1200,
+      "main_outputs": "Figure 6; Table S4"
+    },
+    {
+      "analysis": "Buffered spatial sensitivity",
+      "mechanisms": "All five",
+      "protocols": "Tile-disjoint blocks with 1/2/4-tile buffers",
+      "models": "Six",
+      "experimental_unit": "Same five split/response repeats; buffer 0 reused",
+      "n_fits": 450,
+      "n_diagnostic_records": 675,
+      "main_outputs": "Figure 5D; buffer and distance supplement"
+    }
+  ]
+}

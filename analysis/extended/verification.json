@@ -1,0 +1,144 @@
+{
+  "status": "passed",
+  "n_checks": 26,
+  "n_passed": 26,
+  "max_errors": {
+    "positive_normalization": 0.0,
+    "positive_cosine": 0.0,
+    "signed_cosine": 0.0,
+    "centered_cosine": 0.0,
+    "direct_rmse": 0.0
+  },
+  "checks": [
+    {
+      "check": "run_status",
+      "passed": true,
+      "detail": "completed"
+    },
+    {
+      "check": "fit_count",
+      "passed": true,
+      "detail": "600"
+    },
+    {
+      "check": "fit_key_unique",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "five_repeats",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "120_fits_per_repeat",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "diagnostic_count",
+      "passed": true,
+      "detail": "900"
+    },
+    {
+      "check": "diagnostic_key_unique",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "vector_rows",
+      "passed": true,
+      "detail": "11700"
+    },
+    {
+      "check": "explanation_rows",
+      "passed": true,
+      "detail": "600"
+    },
+    {
+      "check": "explanation_repeat_zero_only",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "five_explanation_repeats",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "r2_fit_result_consistency",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "rmse_fit_result_consistency",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "vector_groups_recomputed",
+      "passed": true,
+      "detail": "900"
+    },
+    {
+      "check": "positive_normalization",
+      "passed": true,
+      "detail": "0.0"
+    },
+    {
+      "check": "positive_cosine_recomputed",
+      "passed": true,
+      "detail": "0.0"
+    },
+    {
+      "check": "signed_cosine_recomputed",
+      "passed": true,
+      "detail": "0.0"
+    },
+    {
+      "check": "centered_cosine_recomputed",
+      "passed": true,
+      "detail": "0.0"
+    },
+    {
+      "check": "direct_rmse_recomputed",
+      "passed": true,
+      "detail": "0.0"
+    },
+    {
+      "check": "500_oracle_starts",
+      "passed": true,
+      "detail": "500"
+    },
+    {
+      "check": "five_starts_each",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "start_loss_finite",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "optimizer_success_flag_consistent",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "discrete_rows",
+      "passed": true,
+      "detail": "10"
+    },
+    {
+      "check": "discrete_start_records",
+      "passed": true,
+      "detail": "80"
+    },
+    {
+      "check": "threshold_sensitivity_rows",
+      "passed": true,
+      "detail": ""
+    }
+  ]
+}

@@ -1,0 +1,7 @@
+﻿analysis,mechanisms,protocols,models,experimental_unit,n_fits,n_diagnostic_records,main_outputs
+Original three-seed core,All five,Four core protocols,Six,One data-response instance; three algorithm seeds,360,540,Table 2; original branch and shift diagnostics; Figure 3 vectors
+Five independent split/response repeats,All five,Four core protocols,Six,Five split/response repeats; model seed 101,600,900,"Table 1; Figures 2, 4; uncertainty and paired comparisons"
+Explanation-only repeats,All five,Four core protocols,"GAM, MLP, random forest",Five explanation seeds on repeat-0 fixed fitted models,0,600,Explanation-only SD and variance-source comparison
+Five repeated spatial partitions,"Linear, monotonic link, nonlinear additive",Tile-disjoint blocks,"Ridge, MLP, oracle",Five spatial partitions,45,75,Figure 5A
+Stress experiments,Linear and nonlinear additive,Random pixel and tile-disjoint blocks,"Ridge, MLP, oracle",Five response/sampling replicates per stress condition,720,1200,Figure 6; Table S4
+Buffered spatial sensitivity,All five,Tile-disjoint blocks with 1/2/4-tile buffers,Six,Same five split/response repeats; buffer 0 reused,450,675,Figure 5D; buffer and distance supplement

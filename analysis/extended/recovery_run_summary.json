@@ -1,0 +1,26 @@
+{
+  "status": "completed",
+  "elapsed_seconds": 1170.0560538768768,
+  "independent_data_response_replicates": 5,
+  "mechanism_protocol_instances": 20,
+  "fits": 600,
+  "diagnostic_rows": 900,
+  "explanation_rows": 600,
+  "model_seed": 101,
+  "split_seeds": [
+    20270001,
+    20270002,
+    20270003,
+    20270004,
+    20270005
+  ],
+  "response_seeds": [
+    20280001,
+    20280002,
+    20280003,
+    20280004,
+    20280005
+  ],
+  "constrained_starts_per_fit": 5,
+  "original_results_overwritten": false
+}

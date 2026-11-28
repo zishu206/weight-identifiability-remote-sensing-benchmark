@@ -1,0 +1,15 @@
+{
+  "status": "completed",
+  "elapsed_seconds": 750.1485080718994,
+  "new_buffer_widths_tiles": [
+    1,
+    2,
+    4
+  ],
+  "independent_replicates": 5,
+  "new_fits": 450,
+  "new_diagnostic_rows": 675,
+  "new_vector_rows": 8775,
+  "original_results_overwritten": false,
+  "test_response_identical_to_buffer_zero": true
+}

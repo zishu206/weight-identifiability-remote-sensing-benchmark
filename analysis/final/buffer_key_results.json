@@ -1,0 +1,149 @@
+{
+  "status": "completed",
+  "new_fits": 450,
+  "new_diagnostic_records": 675,
+  "new_vector_records": 8775,
+  "all_optimizer_success": true,
+  "coverage": [
+    {
+      "buffer_tiles": 0,
+      "train_tiles_min": 408,
+      "train_tiles_median": 438.0,
+      "train_tiles_max": 462,
+      "retained_fraction_min": 1.0,
+      "retained_fraction_median": 1.0,
+      "retained_fraction_max": 1.0
+    },
+    {
+      "buffer_tiles": 1,
+      "train_tiles_min": 235,
+      "train_tiles_median": 270.0,
+      "train_tiles_max": 274,
+      "retained_fraction_min": 0.5622009569,
+      "retained_fraction_median": 0.5931372549,
+      "retained_fraction_max": 0.6187214612
+    },
+    {
+      "buffer_tiles": 2,
+      "train_tiles_min": 95,
+      "train_tiles_median": 100.0,
+      "train_tiles_max": 134,
+      "retained_fraction_min": 0.2142857143,
+      "retained_fraction_median": 0.2272727273,
+      "retained_fraction_max": 0.3059360731
+    },
+    {
+      "buffer_tiles": 4,
+      "train_tiles_min": 6,
+      "train_tiles_median": 19.0,
+      "train_tiles_max": 29,
+      "retained_fraction_min": 0.014354067,
+      "retained_fraction_median": 0.0423162584,
+      "retained_fraction_max": 0.0662100457
+    }
+  ],
+  "nearest_distance": [
+    {
+      "buffer_tiles": 0,
+      "subset": "test_to_train_nearest",
+      "nearest_min_tiles": 1.0,
+      "nearest_median_of_group_medians_tiles": 2.0,
+      "nearest_max_tiles": 5.0
+    },
+    {
+      "buffer_tiles": 0,
+      "subset": "validation_to_train_nearest",
+      "nearest_min_tiles": 1.0,
+      "nearest_median_of_group_medians_tiles": 1.5,
+      "nearest_max_tiles": 5.0
+    },
+    {
+      "buffer_tiles": 1,
+      "subset": "test_to_train_nearest",
+      "nearest_min_tiles": 2.0,
+      "nearest_median_of_group_medians_tiles": 3.0,
+      "nearest_max_tiles": 6.0
+    },
+    {
+      "buffer_tiles": 1,
+      "subset": "validation_to_train_nearest",
+      "nearest_min_tiles": 2.0,
+      "nearest_median_of_group_medians_tiles": 3.0,
+      "nearest_max_tiles": 6.0
+    },
+    {
+      "buffer_tiles": 2,
+      "subset": "test_to_train_nearest",
+      "nearest_min_tiles": 3.0,
+      "nearest_median_of_group_medians_tiles": 5.0,
+      "nearest_max_tiles": 14.0
+    },
+    {
+      "buffer_tiles": 2,
+      "subset": "validation_to_train_nearest",
+      "nearest_min_tiles": 3.0,
+      "nearest_median_of_group_medians_tiles": 5.0,
+      "nearest_max_tiles": 13.0
+    },
+    {
+      "buffer_tiles": 4,
+      "subset": "test_to_train_nearest",
+      "nearest_min_tiles": 5.0,
+      "nearest_median_of_group_medians_tiles": 16.0,
+      "nearest_max_tiles": 48.0
+    },
+    {
+      "buffer_tiles": 4,
+      "subset": "validation_to_train_nearest",
+      "nearest_min_tiles": 5.0,
+      "nearest_median_of_group_medians_tiles": 16.0,
+      "nearest_max_tiles": 46.0
+    }
+  ],
+  "pc1_correlation_distance_1": 0.8984968540066882,
+  "pc1_correlation_distance_8": 0.15702137156339227,
+  "linear_direct_rmse_median_by_buffer": {
+    "Ridge": [
+      0.0015634027504446296,
+      0.001112578249966458,
+      0.0013048293332115002,
+      0.002844842748465195
+    ],
+    "ElasticNet": [
+      0.004240846574264541,
+      0.004063446917751466,
+      0.00392487069433596,
+      0.004843929084957719
+    ],
+    "Constrained": [
+      0.001210758875109197,
+      0.0011634485054596252,
+      0.0012862221300297154,
+      0.001530433952430089
+    ]
+  },
+  "random_forest_linear_r2_median_by_buffer": [
+    0.9199933033541944,
+    0.9164128482522566,
+    0.876189425626962,
+    0.7746636252446408
+  ],
+  "random_forest_hybrid_r2_median_by_buffer": [
+    0.9453329744486143,
+    0.9450289919688318,
+    0.9413547575677077,
+    0.8107327804090754
+  ],
+  "mlp_hybrid_r2_median_by_buffer": [
+    0.9584483193279585,
+    0.9580242905855764,
+    0.9565744727790545,
+    0.8952848583995976
+  ],
+  "mlp_hybrid_clean_rmse_median_by_buffer": [
+    0.006259685565996544,
+    0.0069965310553929995,
+    0.00828564197863405,
+    0.024910102638420126
+  ]
+}

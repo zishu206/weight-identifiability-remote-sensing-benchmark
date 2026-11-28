@@ -1,0 +1,9 @@
+buffer_tiles,subset,nearest_min_tiles,nearest_median_of_group_medians_tiles,nearest_max_tiles
+0,test_to_train_nearest,1.0,2.0,5.0
+0,validation_to_train_nearest,1.0,1.5,5.0
+1,test_to_train_nearest,2.0,3.0,6.0
+1,validation_to_train_nearest,2.0,3.0,6.0
+2,test_to_train_nearest,3.0,5.0,14.0
+2,validation_to_train_nearest,3.0,5.0,13.0
+4,test_to_train_nearest,5.0,16.0,48.0
+4,validation_to_train_nearest,5.0,16.0,46.0

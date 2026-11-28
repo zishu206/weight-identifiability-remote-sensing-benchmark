@@ -1,0 +1,51 @@
+{
+  "crs": "EPSG:4326",
+  "epsg": 4326,
+  "crs_name": "WGS 84 geographic coordinate system",
+  "coordinate_units": "decimal degrees",
+  "source_raster": {
+    "width": 6280,
+    "height": 11348,
+    "band_count": 13
+  },
+  "tile_size_pixels": 128,
+  "affine": {
+    "a": 0.00026949458523585647,
+    "b": 0.0,
+    "c": 119.30767833518078,
+    "d": 0.0,
+    "e": -0.00026949458523585647,
+    "f": 24.95978000078932
+  },
+  "index_mapping": {
+    "global_pixel_row": "r = GR * 128 + i",
+    "global_pixel_column": "c = GC * 128 + j",
+    "x_coordinate": "x = affine.c + affine.a * c + affine.b * r",
+    "y_coordinate": "y = affine.f + affine.e * r + affine.d * c",
+    "i": "within-tile row index, 0-127",
+    "j": "within-tile column index, 0-127"
+  },
+  "bounds_convention": "left/right are longitude; top/bottom are latitude; bounds use tile edge coordinates",
+  "common_domain_tile_count": 771,
+  "common_domain_union_bounds": {
+    "left_lon": 120.17006100793552,
+    "bottom_lat": 21.958688299602823,
+    "right_lon": 120.99794837378008,
+    "top_lat": 24.89078938696894
+  },
+  "first_tile_example": {
+    "tile_order_0based": 0.0,
+    "GR": 2.0,
+    "GC": 48.0,
+    "row_start": 256.0,
+    "row_end_exclusive": 384.0,
+    "col_start": 6144.0,
+    "col_end_exclusive": 6272.0,
+    "left_lon": 120.96345306686989,
+    "top_lat": 24.89078938696894,
+    "right_lon": 120.99794837378008,
+    "bottom_lat": 24.85629408005875,
+    "center_lon": 120.98070072032498,
+    "center_lat": 24.873541733513846
+  }
+}
