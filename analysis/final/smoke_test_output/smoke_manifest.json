@@ -1,0 +1,18 @@
+{
+  "data_type": "deterministic synthetic tabular channels; not real EO data",
+  "seed": 20261128,
+  "tile_shape": [
+    36,
+    13,
+    128,
+    128
+  ],
+  "sample_sizes": {
+    "train": 1000,
+    "validation": 400,
+    "test": 400
+  },
+  "fit_count": 12,
+  "all_finite_r2": true,
+  "result_sha256": "0f03de9ecb28be07d9dee0b794db71646006b2453d9525918977de072194b2af"
+}

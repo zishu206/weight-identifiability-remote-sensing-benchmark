@@ -38,7 +38,7 @@ def sha256(path):
 def positive_normalize(v):
     q = np.clip(np.asarray(v, dtype=np.float64), 0.0, None)
     s = q.sum()
-    return q / s if np.isfinite(s) and s > 0 else np.baseline_like(q, np.nan)
+    return q / s if np.isfinite(s) and s > 0 else np.full_like(q, np.nan, dtype=np.float64)
 
 
 def alignment_metrics(q, w):
