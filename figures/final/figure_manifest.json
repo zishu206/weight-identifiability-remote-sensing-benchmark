@@ -8,36 +8,56 @@
   {
     "file": "fig2.png",
     "vector_file": "fig2.pdf",
+    "svg_file": "fig2.svg",
     "caption": "Direct RMSE normalized by the uniform-weight baseline and test prediction across five independent replicates.",
     "source": "extended/recovery_results.csv; final/recovery_per_fit_relative_metrics.csv"
   },
   {
     "file": "fig3.png",
     "vector_file": "fig3.pdf",
+    "svg_file": "fig3.svg",
     "caption": "Within-model diagnostic vectors on a common 0–1 scale; values omitted in-panel for legibility.",
     "source": "baseline/baseline_core_vectors.csv"
   },
   {
     "file": "fig4.png",
     "vector_file": "fig4.pdf",
-    "caption": "Prediction, directional alignment and native-scale diagnostic differences for interactions and the hybrid minimum branch.",
+    "svg_file": "fig4.svg",
+    "caption": "Prediction, directional alignment and L1-positive-normalized diagnostic-to-target RMSE for interactions and the hybrid minimum branch; the third column is not a native-scale parameter error.",
     "source": "extended/recovery_results.csv"
   },
   {
     "file": "fig5.png",
     "vector_file": "fig5.pdf",
+    "svg_file": "fig5.svg",
     "caption": "Spatial replication, NLI-selected shift and buffered spatial-block sensitivity.",
     "source": "baseline/baseline_perturbation_results.csv; extended/shift_matched_prediction_delta.csv; final/all_buffer_results.csv"
   },
   {
     "file": "fig6.png",
     "vector_file": "fig6.pdf",
+    "svg_file": "fig6.svg",
     "caption": "Noise, sample size, discretization and joint-distribution stress with five-replicate ranges and a multistart check.",
     "source": "baseline/baseline_perturbation_results.csv; extended/discrete_multistart.csv"
   },
   {
+    "file": "fig7.png",
+    "vector_file": "fig7.pdf",
+    "svg_file": "fig7.svg",
+    "caption": "Target-matched diagnostic agreement and controlled mechanism gradients. Same-diagnostic target cosine compares fitted-model permutation importance with the true response function under identical samples and perturbation seeds; it is distinct from cosine to the generating coefficient vector.",
+    "source": "teacher_review/target_matched_and_controlled_records.csv"
+  },
+  {
+    "file": "figS2_support_matched_metric.png",
+    "vector_file": "figS2_support_matched_metric.pdf",
+    "svg_file": "figS2_support_matched_metric.svg",
+    "caption": "Support-matched buffer analysis. Tile count and training-pixel count are fixed within each repeat; distances are calculated after transformation from EPSG:4326 to EPSG:32651.",
+    "source": "teacher_review/support_matched_results.csv and support_matched_coverage_metric.csv"
+  },
+  {
     "file": "figS1_spatial_distance_correlation.png",
     "vector_file": "figS1_spatial_distance_correlation.pdf",
+    "svg_file": "figS1_spatial_distance_correlation.svg",
     "caption": "Descriptive PC1 and channel pair correlations at 1–8 tile distances.",
     "source": "final/spatial_distance_correlation.csv"
   }
