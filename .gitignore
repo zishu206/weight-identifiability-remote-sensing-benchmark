@@ -16,8 +16,8 @@ private_data/
 *.apr
 *.dbg
 
-# Large data assets are not stored in the normal Git history
-*.npz
+# Restricted source data and archives; saved diagnostic NPZ outputs may be tracked
+common_domain*.npz
 *.tif
 *.tiff
 *.zip
