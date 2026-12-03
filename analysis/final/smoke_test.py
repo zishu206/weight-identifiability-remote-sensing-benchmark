@@ -21,6 +21,7 @@ CFG = json.loads((BASELINE / "baseline_config.json").read_text(encoding="utf-8")
 CFG["core"]["sample_sizes"] = {"train": 1000, "validation": 400, "test": 400}
 CFG["models"]["bp"]["max_iter"] = 50
 CFG["models"]["bp"]["n_iter_no_change"] = 10
+CFG["models"]["random_forest"]["n_jobs"] = 1
 CFG["explanation"]["test_subsample"] = 100
 CFG["explanation"]["permutation_repeats"] = 1
 MODEL_KEYS = {"Ridge": "ridge", "ElasticNet": "elastic_net", "RandomForest": "rf", "BP": "bp", "GAM": "gam", "Constrained": "constrained"}
